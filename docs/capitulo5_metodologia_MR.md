@@ -198,6 +198,38 @@ El sistema se implementó en Python, con PyTorch para las redes (Paszke et al., 
 
 **Ejecución en Colab.** Las corridas largas (entrenamiento de los Ejecutores, evaluación final y controles) se ejecutaron con cuadernos de Google Colab versionados en el repositorio. Sus resultados se guardaron como archivos JSON y se consolidaron con scripts reproducibles (Anexo C).
 
+**Librerías y versiones.** La tabla indica las librerías principales, su versión, para qué se usaron y si se usaron o no en el resultado final. Las versiones del entorno de ABIDES quedaron congeladas el 15 de octubre de 2026 para que los resultados puedan repetirse.
+
+**Tabla.** Librerías principales, versión, uso y si se usaron en el resultado final.
+
+| Librería | Versión | Para qué | ¿Se usó? |
+|---|---|---|---|
+| Python | 3.9.23 | Lenguaje; es la versión que exige ABIDES | Sí |
+| PyTorch | 1.13.1 (CPU) | Redes Actor-Crítico y algoritmo PPO, implementado por el equipo | Sí |
+| ABIDES (abides-core, abides-markets, abides-gym) | Repositorio oficial | Simulador del libro de órdenes | Sí |
+| Gymnasium y Gym | 0.29.1 y 0.18.0 | Interfaz de los entornos; Gym solo porque lo exige ABIDES-Gym | Sí |
+| NumPy y pandas | 1.22.0 y 1.2.4 (entorno de ABIDES) | Cálculo y manejo de datos | Sí |
+| yfinance | 1.2.0 | Descarga de velas desde Yahoo Finance | Sí |
+| SciPy | 1.13.0 | Pruebas estadísticas | Sí |
+| scikit-learn | 1.6.1 | Solo la normalización de variables (MinMax) | Sí |
+| Matplotlib, seaborn y pytest | 3.5 a 3.8, 0.13 y 8 | Figuras y pruebas automáticas | Sí |
+| TensorBoard y Shimmy | 2.16.2 y 1.3.0 | Se instalaron, pero se reemplazaron por registros propios y por Gym | No |
+| Stable-Baselines3 y Ray (RLlib) | — | Implementaciones de PPO de terceros; se prefirió programar PPO para controlar el protocolo jerárquico | No |
+
+**Entorno de cómputo y costo operacional.** Todas las herramientas se usaron en sus planes gratuitos entre agosto y noviembre de 2026. Como sus condiciones pueden cambiar (por ejemplo, que un servicio gratuito pase a ser de pago), la tabla deja registrado el plan, el costo y las fechas de uso.
+
+**Tabla.** Herramientas, plan y costo al momento de usarlas, fechas de uso y riesgo a futuro.
+
+| Herramienta | Uso | Plan y costo cuando se usó | Fechas de uso | Riesgo a futuro |
+|---|---|---|---|---|
+| Google Colab | Entrenamiento, simulación y evaluación | Gratuito (costo 0); CPU sin GPU; dos sesiones simultáneas | Agosto a noviembre de 2026 | Los límites o el precio pueden cambiar; Colab Pro es de pago |
+| Google Drive | Guardar redes entrenadas y resultados | Gratuito (cuota de 15 GB) | Agosto a noviembre de 2026 | Cuota de espacio |
+| GitHub | Código, revisión (*pull requests*) y versiones | Gratuito | 19 de agosto a 28 de noviembre de 2026 | Bajo |
+| Yahoo Finance (`yfinance`) | Datos del IPSA | Gratuito y no oficial; solo 60 días en velas de 5 minutos | *Snapshot* del 23 de agosto de 2026 y posteriores | Puede cambiar o cerrarse; por eso se conservaron *snapshots* fechados |
+| ABIDES | Simulador de mercado | Código abierto (costo 0) | Septiembre a noviembre de 2026 | Exige versiones antiguas de Python y de librerías |
+
+En Colab se usó Python 3.9.23 en un entorno de conda (instalado con `condacolab`) con PyTorch 1.13.1 para CPU. Los tiempos de cómputo fueron de unos 57 minutos para el Ejecutor, 40 minutos para el Maestro y unas 2 horas por cuaderno para las 90 corridas de la evaluación final, con un total aproximado de 50 horas. El costo económico total fue cero. Como todo corre en CPU, el proyecto puede repetirse en un computador personal si cambian las condiciones de los planes gratuitos.
+
 ---
 
 ## 5.5 Calibración del simulador ABIDES

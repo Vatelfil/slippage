@@ -1,4 +1,30 @@
-El proyecto se organizó en nueve sprints de aproximadamente dos semanas. Los sprints 1 y 2 correspondieron a la fase del anteproyecto (Título I) y los sprints 3 al 9 al Título II. La tabla muestra las tareas planificadas en cada sprint, su responsable según el plan de desarrollo y el capítulo de este informe donde se presenta su resultado.
+El proyecto se organizó en nueve sprints de aproximadamente dos semanas. Los sprints 1 y 2 correspondieron a la fase del anteproyecto (Título I) y los sprints 3 al 9 al Título II.
+
+**Tabla.** Fechas de cada sprint en 2026.
+
+| Sprint | Fechas | Foco principal |
+|---|---|---|
+| 1 | 17 al 28 de agosto | Alistamiento y pipeline de datos |
+| 2 | 31 de agosto al 11 de septiembre | Variables del Maestro y especificación del entorno |
+| 3 | 14 al 25 de septiembre | Redes, calibración de Poisson y espacios de Gymnasium |
+| 4 | 28 de septiembre al 9 de octubre | PPO, recompensas, calibración y validación de ABIDES |
+| 5 | 12 al 23 de octubre | Integración Maestro–Ejecutores, entrenamiento y benchmarks |
+| 6 | 26 de octubre al 6 de noviembre | Ajuste de hiperparámetros y primera evaluación |
+| 7 | 9 al 20 de noviembre | Evaluación final, comparación estadística y sensibilidad |
+| 8 | 23 de noviembre al 4 de diciembre | Redacción del informe |
+| 9 | Desde el 7 de diciembre | Conclusiones y defensa |
+
+**Tabla.** Sprints en que se trabajó cada objetivo del Título I.
+
+| Objetivo | Sprints | Cantidad de sprints |
+|---|---|---|
+| General: sistema de coordinación de agentes con aprendizaje por refuerzo | 1 a 9 | 9 |
+| Específico 1: entorno de simulación del libro de órdenes | 3 a 5 | 3 |
+| Específico 2: arquitectura jerárquica Maestro–Ejecutores con PPO | 3 a 6 | 4 |
+| Específico 3: funciones de recompensa | 4 a 6 | 3 |
+| Específico 4: evaluación contra TWAP y VWAP | 5 a 7 | 3 |
+
+La tabla siguiente muestra las tareas planificadas en cada sprint, su responsable según el plan de desarrollo y el capítulo de este informe donde se presenta su resultado.
 
 | Sprint | Tarea | Responsable en el plan | Dónde se informa |
 |---|---|---|---|
